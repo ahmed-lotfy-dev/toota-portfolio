@@ -106,7 +106,7 @@ export function DashboardControls({ className }: DashboardControlsProps) {
         variant="outline"
         className="h-11 w-full rounded-xl border-destructive/30 bg-destructive/15 text-destructive hover:bg-destructive/25 hover:text-destructive"
         onClick={async () => {
-          await signOut();
+          await signOut({});
           router.replace("/auth/login", { locale });
           router.refresh();
         }}

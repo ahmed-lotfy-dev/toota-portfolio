@@ -20,7 +20,7 @@ export function SignOutAction({ className, showLabel = true, onDone }: SignOutAc
     if (isLoading) return;
     setIsLoading(true);
     try {
-      await signOut();
+      await signOut({});
       onDone?.();
       window.location.href = `/${locale}`;
     } finally {
