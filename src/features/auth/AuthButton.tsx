@@ -27,9 +27,10 @@ export function AuthButton({ callbackURL }: AuthButtonProps) {
   }
 
   if (session) {
+    const userMail = (session as { user?: { email?: string | null } }).user?.email;
     return (
       <div className="flex items-center gap-4">
-        {session.user.email.trim().toLowerCase() === adminEmail && (
+        {userMail?.trim().toLowerCase() === adminEmail && (
           <Button variant="outline" size="sm" asChild className="hidden md:flex border-blue-200 dark:border-blue-900 bg-blue-50/50 dark:bg-blue-950/20 text-blue-700 dark:text-blue-300">
             <Link href="/dashboard">
               <ShieldCheck className="mr-2 h-4 w-4" />
