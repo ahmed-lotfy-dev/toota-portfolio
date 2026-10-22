@@ -119,6 +119,9 @@ export const twoFactor = pgTable("twoFactor", {
   secret: text("secret").notNull(),
   backupCodes: text("backup_codes").notNull(),
   userId: text("user_id").notNull().references(() => user.id, { onDelete: "cascade" }),
+  verified: boolean("verified").notNull().default(false),
+  failedVerificationCount: integer("failedVerificationCount").notNull().default(0),
+  lockedUntil: timestamp("lockedUntil"),
 });
 
 export const backupSettings = pgTable("backup_settings", {
