@@ -41,7 +41,7 @@ export function AuthButton({ callbackURL }: AuthButtonProps) {
         <Button
           variant="ghost"
           size="sm"
-          onClick={async () => await signOut()}
+          onClick={async () => await signOut({})}
           className="text-zinc-500 hover:text-red-600 transition-colors"
         >
           <LogOut className="mr-2 h-4 w-4" />
