@@ -3,7 +3,7 @@
 
 > **Role:** Full-Stack Developer
 > **Tech Stack:** Laravel 12, Livewire 3, Alpine.js, Tailwind CSS, Cloudflare R2
-> **Live Demo:** [toota-art.ahmedlotfy.site](https://toota-art.ahmedlotfy.site)
+> **Live Demo:** [tootaverse.alotfy.site](https://tootaverse.alotfy.site)
 
 ---
 

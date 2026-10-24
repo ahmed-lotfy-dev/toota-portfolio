@@ -6,6 +6,12 @@ import { db } from "@/db";
 import * as schema from "@/db/schema";
 
 export const auth = betterAuth({
+  baseURL: process.env.BETTER_AUTH_URL ?? "https://tootaverse.alotfy.site",
+  trustedOrigins: [
+    "https://tootaverse.alotfy.site",
+    "https://totoa-art.alotfy.site",
+    process.env.NEXT_PUBLIC_APP_URL ?? "https://tootaverse.alotfy.site",
+  ],
   database: drizzleAdapter(db, {
     provider: "pg",
     schema: schema,
